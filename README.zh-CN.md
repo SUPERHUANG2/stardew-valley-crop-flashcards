@@ -1,8 +1,8 @@
-# 星露谷物语作物英语闪卡
+# 星露谷物语作物英语闪卡 · A4 打印版
 
-[English](./README.md) · **简体中文**
+[English](./README.md) · **简体中文** · [繁體中文](./README.zh-Hant.md) · [日本語](./README.ja.md) · [한국어](./README.ko.md) · [Español](./README.es.md) · [Português (Brasil)](./README.pt-BR.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Italiano](./README.it.md) · [Русский](./README.ru.md) · [العربية](./README.ar.md) · [हिन्दी](./README.hi.md) · [Bahasa Indonesia](./README.id.md) · [Türkçe](./README.tr.md) · [Tiếng Việt](./README.vi.md) · [ไทย](./README.th.md) · [Polski](./README.pl.md)
 
-全套共 95 张《星露谷物语》作物英语闪卡。每张 A4 纸最多可打印 4 张卡片，裁切并对折后，每张卡片为 63 × 84 毫米。
+免费下载四季 A4 PDF，共 95 张《星露谷物语》作物英语闪卡，每张都有插图和英文例句。每张 A4 纸最多可打印 4 张卡片，裁切并对折后，每张卡片为 63 × 84 毫米。
 
 | 季节 | 卡片数 | A4 页数 | PDF 下载 |
 | --- | ---: | ---: | --- |
