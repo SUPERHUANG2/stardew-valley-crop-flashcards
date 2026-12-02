@@ -1,5 +1,7 @@
 # Stardew Valley Crop Flashcards
 
+**English** · [简体中文](./README.zh-CN.md)
+
 Print 95 English crop flashcards for Stardew Valley. Each A4 sheet holds up to four cards. A finished card measures 63 × 84 mm.
 
 | Season | Cards | A4 pages | PDF |
