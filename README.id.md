@@ -13,4 +13,23 @@ Unduh gratis 95 kartu kosakata bahasa Inggris tentang tanaman di Stardew Valley,
 
 Cetak pada satu sisi kertas A4 dengan ukuran asli (100%). Gunting mengikuti garis utuh, lalu lipat mengikuti garis putus-putus dengan sisi cetak menghadap ke luar.
 
+## Apa isi tiap set kartu?
+
+Sisi depan menampilkan ilustrasi. Sisi belakang memuat nama dalam bahasa Inggris dan contoh kalimat. Berikut tiga contoh untuk setiap musim.
+
+- [Musim semi](https://poko.buzz/stardew-valley-crop-flashcards/spring) · Carrot, Cauliflower, Strawberry
+- [Musim panas](https://poko.buzz/stardew-valley-crop-flashcards/summer) · Blueberry, Melon, Tomato
+- [Musim gugur](https://poko.buzz/stardew-valley-crop-flashcards/fall) · Pumpkin, Cranberries, Grape
+- [Musim dingin](https://poko.buzz/stardew-valley-crop-flashcards/winter) · Powdermelon, Snow Yam, Winter Seeds
+
+## Kenapa memakai kartu ini?
+
+Jika kamu mengenali suatu benda di Stardew Valley, tetapi lupa nama bahasa Inggrisnya, gunakan gambar sebagai petunjuk. Contoh kalimat membantu kamu membicarakan kegiatan dalam gim, seperti menanam atau mengumpulkan hasil liar. Cetak kartu untuk latihan bersama teman atau berlatih sendiri secara daring.
+
+## Cara berlatih
+
+1. Lihat gambarnya, lalu coba ucapkan atau tulis nama Inggrisnya dari ingatan.
+2. Balik kartu untuk mencocokkan nama, lalu baca kalimatnya. Ini contoh pada kartu Snow Yam “I dug up a snow yam with my hoe.”
+3. Buat kalimat dengan kata itu tentang kegiatanmu dalam gim. Sisihkan kartu yang salah kamu tebak dan coba lagi di akhir latihan.
+
 [Berlatih dengan kartu secara daring di Poko](https://poko.buzz/stardew-valley-crop-flashcards)

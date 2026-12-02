@@ -13,4 +13,23 @@ Descarga gratis 95 tarjetas de vocabulario en inglés sobre los cultivos de Star
 
 Imprime a una cara en papel A4 y al tamaño real (100 %). Recorta por las líneas continuas y dobla por las líneas discontinuas, con las caras impresas hacia fuera.
 
+## ¿Qué incluye cada mazo?
+
+En el anverso hay una ilustración. En el reverso aparecen el nombre en inglés y una frase de ejemplo. Aquí tienes tres ejemplos de cada estación.
+
+- [Primavera](https://poko.buzz/stardew-valley-crop-flashcards/spring) · Carrot, Cauliflower, Strawberry
+- [Verano](https://poko.buzz/stardew-valley-crop-flashcards/summer) · Blueberry, Melon, Tomato
+- [Otoño](https://poko.buzz/stardew-valley-crop-flashcards/fall) · Pumpkin, Cranberries, Grape
+- [Invierno](https://poko.buzz/stardew-valley-crop-flashcards/winter) · Powdermelon, Snow Yam, Winter Seeds
+
+## ¿Para qué sirven las tarjetas?
+
+Si reconoces un objeto de Stardew Valley y te cuesta recordar su nombre en inglés, puedes usar el dibujo como pista. Las frases te ayudan a hablar de acciones del juego, como sembrar o recolectar. Imprime un mazo para practicar con alguien o practica por tu cuenta en línea.
+
+## Cómo practicar
+
+1. Mira el dibujo e intenta decir o escribir de memoria el nombre en inglés.
+2. Dale la vuelta a la tarjeta, comprueba el nombre y lee la frase. La tarjeta de Snow Yam dice “I dug up a snow yam with my hoe.”
+3. Usa la palabra en una frase sobre algo que hiciste en el juego. Aparta las tarjetas que falles y vuelve a intentarlo al final.
+
 [Practicar con las tarjetas en Poko](https://poko.buzz/stardew-valley-crop-flashcards)

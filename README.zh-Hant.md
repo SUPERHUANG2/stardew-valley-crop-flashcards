@@ -13,4 +13,23 @@
 
 請選擇 **A4、單面、100% 實際大小**列印。沿實線裁切，再沿虛線對摺，讓印刷面朝外。
 
+## 有哪些單字卡？
+
+卡片正面是插圖，背面是英文名稱和一句遊戲情境例句。下面每季列出三張範例卡。
+
+- [春季](https://poko.buzz/stardew-valley-crop-flashcards/spring) · Carrot, Cauliflower, Strawberry
+- [夏季](https://poko.buzz/stardew-valley-crop-flashcards/summer) · Blueberry, Melon, Tomato
+- [秋季](https://poko.buzz/stardew-valley-crop-flashcards/fall) · Pumpkin, Cranberries, Grape
+- [冬季](https://poko.buzz/stardew-valley-crop-flashcards/winter) · Powdermelon, Snow Yam, Winter Seeds
+
+## 為什麼用這套卡？
+
+如果你在《星露谷物語》裡認得物品，卻一時想不起英文名稱，可以先看圖回想，再用背面的例句練習用英文描述種植、採集等遊戲中的動作。可以列印後和朋友互相出題，也可以自己線上練習。
+
+## 怎麼練習？
+
+1. 先只看正面的圖，試著說出或寫下英文名稱。
+2. 翻面核對，再唸一遍例句。Snow Yam 卡上的例句是 “I dug up a snow yam with my hoe.”
+3. 用這個詞說一句自己在遊戲裡做過的事。猜錯的卡先放一旁，最後再練一輪。
+
 [在 Poko 線上練習單字卡](https://poko.buzz/stardew-valley-crop-flashcards)

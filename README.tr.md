@@ -13,4 +13,23 @@ Stardew Valley ürünlerinden esinlenen 95 İngilizce kelime kartını ücretsiz
 
 A4 kâğıda, tek taraflı ve gerçek boyutta (%100) yazdır. Düz çizgilerden kes ve baskılı yüzler dışa bakacak şekilde kesik çizgilerden katla.
 
+## Her destede hangi kartlar var?
+
+Kartın ön yüzünde bir görsel, arka yüzünde İngilizce ad ve bir örnek cümle bulunur. Her mevsimden üç örnek aşağıda.
+
+- [İlkbahar](https://poko.buzz/stardew-valley-crop-flashcards/spring) · Carrot, Cauliflower, Strawberry
+- [Yaz](https://poko.buzz/stardew-valley-crop-flashcards/summer) · Blueberry, Melon, Tomato
+- [Sonbahar](https://poko.buzz/stardew-valley-crop-flashcards/fall) · Pumpkin, Cranberries, Grape
+- [Kış](https://poko.buzz/stardew-valley-crop-flashcards/winter) · Powdermelon, Snow Yam, Winter Seeds
+
+## Bu kartlar ne işe yarar?
+
+Stardew Valley’de bir eşyayı tanıyıp İngilizce adını hatırlayamadığında resim sana ipucu verir. Örnek cümlelerle ekim yapmak veya yabani bitki toplamak gibi oyun içi eylemleri İngilizce anlatabilirsin. Bir arkadaşınla çalışmak için kartları yazdırabilir veya çevrimiçi tek başına çalışabilirsin.
+
+## Nasıl çalışılır?
+
+1. Resme bak ve İngilizce adını hatırlayıp söylemeye veya yazmaya çalış.
+2. Kartı çevir, adı kontrol et ve cümleyi oku. Snow Yam kartındaki örnek şöyle “I dug up a snow yam with my hoe.”
+3. Bu sözcükle oyunda yaptığın bir şeyi anlatan bir cümle kur. Yanlış bildiğin kartları ayırıp alıştırmanın sonunda yeniden dene.
+
 [Poko’da kartlarla çevrimiçi pratik yap](https://poko.buzz/stardew-valley-crop-flashcards)

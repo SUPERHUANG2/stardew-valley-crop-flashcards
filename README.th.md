@@ -13,4 +13,23 @@
 
 พิมพ์หน้าเดียวบนกระดาษ A4 ที่ขนาดจริง (100%) ตัดตามเส้นทึบ แล้วพับตามเส้นประให้ด้านที่พิมพ์หันออกด้านนอก
 
+## ในแต่ละชุดมีการ์ดอะไรบ้าง?
+
+ด้านหน้ามีภาพประกอบ ด้านหลังมีชื่อภาษาอังกฤษและประโยคตัวอย่าง ด้านล่างคือตัวอย่างฤดูละสามใบ
+
+- [ฤดูใบไม้ผลิ](https://poko.buzz/stardew-valley-crop-flashcards/spring) · Carrot, Cauliflower, Strawberry
+- [ฤดูร้อน](https://poko.buzz/stardew-valley-crop-flashcards/summer) · Blueberry, Melon, Tomato
+- [ฤดูใบไม้ร่วง](https://poko.buzz/stardew-valley-crop-flashcards/fall) · Pumpkin, Cranberries, Grape
+- [ฤดูหนาว](https://poko.buzz/stardew-valley-crop-flashcards/winter) · Powdermelon, Snow Yam, Winter Seeds
+
+## การ์ดเหล่านี้ช่วยฝึกอะไร?
+
+ถ้าคุ้นหน้าตาไอเทมใน Stardew Valley แต่ยังนึกชื่อภาษาอังกฤษไม่ออก ให้ใช้ภาพเป็นคำใบ้ ประโยคตัวอย่างช่วยให้ลองพูดถึงสิ่งที่ทำในเกม เช่น การเพาะปลูกหรือเก็บของป่า พิมพ์การ์ดไว้ฝึกกับเพื่อน หรือฝึกคนเดียวทางออนไลน์ก็ได้
+
+## วิธีฝึก
+
+1. ดูภาพแล้วลองนึกชื่อภาษาอังกฤษ จากนั้นพูดหรือเขียนคำนั้น
+2. พลิกการ์ดเพื่อตรวจคำตอบแล้วอ่านประโยค การ์ด Snow Yam มีประโยคว่า “I dug up a snow yam with my hoe.”
+3. ใช้คำนั้นแต่งประโยคเกี่ยวกับสิ่งที่ทำในเกม แยกใบที่ตอบผิดไว้แล้วกลับมาลองอีกครั้งตอนท้าย
+
 [ฝึกคำศัพท์ด้วยแฟลชการ์ดออนไลน์บน Poko](https://poko.buzz/stardew-valley-crop-flashcards)

@@ -13,4 +13,23 @@ Pobierz bezpłatnie 95 angielskich fiszek związanych z uprawami ze Stardew Vall
 
 Drukuj jednostronnie na papierze A4 w rzeczywistym rozmiarze (100%). Wytnij fiszki wzdłuż linii ciągłych i złóż wzdłuż linii przerywanych, z zadrukowanymi stronami na zewnątrz.
 
+## Co zawiera każda talia?
+
+Z przodu jest ilustracja, a z tyłu angielska nazwa i przykładowe zdanie. Poniżej są po trzy przykłady z każdej pory roku.
+
+- [Wiosna](https://poko.buzz/stardew-valley-crop-flashcards/spring) · Carrot, Cauliflower, Strawberry
+- [Lato](https://poko.buzz/stardew-valley-crop-flashcards/summer) · Blueberry, Melon, Tomato
+- [Jesień](https://poko.buzz/stardew-valley-crop-flashcards/fall) · Pumpkin, Cranberries, Grape
+- [Zima](https://poko.buzz/stardew-valley-crop-flashcards/winter) · Powdermelon, Snow Yam, Winter Seeds
+
+## Do czego przydają się fiszki?
+
+Jeśli rozpoznajesz przedmiot ze Stardew Valley, ale nie pamiętasz jego angielskiej nazwy, potraktuj obrazek jako podpowiedź. Przykładowe zdania pomagają mówić po angielsku o czynnościach z gry, takich jak sianie lub zbieranie roślin. Wydrukuj fiszki, aby ćwiczyć z drugą osobą, lub poćwicz samodzielnie online.
+
+## Jak ćwiczyć
+
+1. Spójrz na ilustrację i spróbuj z pamięci powiedzieć lub napisać angielską nazwę.
+2. Odwróć fiszkę, sprawdź nazwę i przeczytaj zdanie. Na fiszce Snow Yam znajdziesz zdanie “I dug up a snow yam with my hoe.”
+3. Użyj tego słowa w zdaniu o czymś, co robisz w grze. Fiszki, na których popełnisz błąd, odłóż na bok i wróć do nich na końcu.
+
 [Ćwicz z fiszkami online na Poko](https://poko.buzz/stardew-valley-crop-flashcards)

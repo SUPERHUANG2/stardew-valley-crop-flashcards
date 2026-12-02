@@ -13,4 +13,23 @@ Tải miễn phí 95 thẻ từ vựng tiếng Anh về cây trồng trong Stard
 
 In một mặt trên giấy A4 ở kích thước thực (100%). Cắt theo đường liền, rồi gấp theo đường nét đứt sao cho hai mặt in hướng ra ngoài.
 
+## Mỗi bộ có những thẻ nào?
+
+Mặt trước là hình minh họa. Mặt sau có tên tiếng Anh và một câu ví dụ. Dưới đây là ba ví dụ cho mỗi mùa.
+
+- [Mùa xuân](https://poko.buzz/stardew-valley-crop-flashcards/spring) · Carrot, Cauliflower, Strawberry
+- [Mùa hè](https://poko.buzz/stardew-valley-crop-flashcards/summer) · Blueberry, Melon, Tomato
+- [Mùa thu](https://poko.buzz/stardew-valley-crop-flashcards/fall) · Pumpkin, Cranberries, Grape
+- [Mùa đông](https://poko.buzz/stardew-valley-crop-flashcards/winter) · Powdermelon, Snow Yam, Winter Seeds
+
+## Vì sao nên dùng các thẻ này?
+
+Nếu bạn nhận ra một vật phẩm trong Stardew Valley nhưng chưa nhớ tên tiếng Anh, hãy dùng hình ảnh làm gợi ý. Các câu ví dụ giúp bạn nói về những việc trong trò chơi như gieo hạt hoặc hái lượm. Bạn có thể in thẻ để luyện với bạn bè hoặc tự luyện trực tuyến.
+
+## Cách luyện tập
+
+1. Nhìn hình và thử nhớ, rồi nói hoặc viết tên tiếng Anh.
+2. Lật thẻ để kiểm tra tên và đọc câu ví dụ. Thẻ Snow Yam có câu “I dug up a snow yam with my hoe.”
+3. Đặt một câu dùng từ đó để kể về việc bạn đã làm trong trò chơi. Để riêng các thẻ đoán sai rồi thử lại vào cuối buổi.
+
 [Luyện tập với thẻ từ trực tuyến trên Poko](https://poko.buzz/stardew-valley-crop-flashcards)

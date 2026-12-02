@@ -15,6 +15,25 @@
 
 اطبع على ورق A4 على وجه واحد وبالحجم الفعلي (100%). قصّ على امتداد الخطوط المتصلة، ثم اطوِ على امتداد الخطوط المتقطّعة بحيث يكون الوجهان المطبوعان إلى الخارج.
 
+## ما البطاقات الموجودة في كل مجموعة؟
+
+على الوجه الأمامي رسم، وعلى الوجه الخلفي الاسم بالإنجليزية وجملة توضيحية. إليك ثلاثة أمثلة لكل فصل.
+
+- [الربيع](https://poko.buzz/stardew-valley-crop-flashcards/spring) · <span dir="ltr">Carrot, Cauliflower, Strawberry</span>
+- [الصيف](https://poko.buzz/stardew-valley-crop-flashcards/summer) · <span dir="ltr">Blueberry, Melon, Tomato</span>
+- [الخريف](https://poko.buzz/stardew-valley-crop-flashcards/fall) · <span dir="ltr">Pumpkin, Cranberries, Grape</span>
+- [الشتاء](https://poko.buzz/stardew-valley-crop-flashcards/winter) · <span dir="ltr">Powdermelon, Snow Yam, Winter Seeds</span>
+
+## لماذا تستخدم هذه البطاقات؟
+
+إذا عرفت العنصر في Stardew Valley وصعب عليك تذكّر اسمه بالإنجليزية، فاستعن بالرسم. تساعدك الجمل التوضيحية على وصف أفعال من اللعبة، مثل الزراعة أو الجمع. اطبعها للتدرّب مع صديق، أو تدرّب وحدك عبر الإنترنت.
+
+## طريقة التدرّب
+
+1. انظر إلى الرسم وحاول قول الاسم الإنجليزي أو كتابته من الذاكرة.
+2. اقلب البطاقة لتتحقّق من الاسم واقرأ الجملة. هذا مثال من بطاقة Snow Yam <span dir="ltr">“I dug up a snow yam with my hoe.”</span>
+3. استخدم الكلمة في جملة عن شيء فعلته في اللعبة. ضع البطاقات التي أخطأت فيها جانبًا، ثم حاول مجددًا في النهاية.
+
 [تدرّب باستخدام البطاقات عبر الإنترنت على Poko](https://poko.buzz/stardew-valley-crop-flashcards)
 
 </div>
