@@ -4,6 +4,8 @@
 
 Lade 95 englische Lernkarten zu den Nutzpflanzen aus Stardew Valley kostenlos als A4-PDF herunter. Zu jeder der vier Jahreszeiten gibt es ein Set mit Bildern und englischen Beispielsätzen. Auf ein Blatt passen bis zu vier Karten. Ausgeschnitten und gefaltet misst jede Karte 63 × 84 mm.
 
+[Weitere Lernkarten zum Ausdrucken: Tiere, Gebäude, Fische und Gegenstände](./pdfs/README.md)
+
 | Jahreszeit | Karten | A4-Seiten | PDF |
 | --- | ---: | ---: | --- |
 | Frühling | 27 | 7 | [Frühlings-PDF herunterladen](./spring-crop-flashcards-print-a4.pdf?raw=true) |

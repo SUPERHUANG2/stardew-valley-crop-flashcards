@@ -4,6 +4,8 @@
 
 Téléchargez gratuitement 95 cartes de vocabulaire anglais illustrées, avec des phrases d’exemple sur les cultures de Stardew Valley. Chaque saison a son propre PDF A4. Une feuille peut contenir jusqu’à quatre cartes de 63 × 84 mm une fois découpées et pliées.
 
+[Autres cartes à imprimer : animaux, bâtiments, poissons et objets](./pdfs/README.md)
+
 | Saison | Cartes | Pages A4 | PDF |
 | --- | ---: | ---: | --- |
 | Printemps | 27 | 7 | [Télécharger le PDF du printemps](./spring-crop-flashcards-print-a4.pdf?raw=true) |

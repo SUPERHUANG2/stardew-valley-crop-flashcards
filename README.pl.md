@@ -4,6 +4,8 @@
 
 Pobierz bezpłatnie 95 angielskich fiszek związanych z uprawami ze Stardew Valley. Zawierają ilustracje i przykładowe zdania. Każda z czterech pór roku ma osobny plik PDF w formacie A4. Na jednym arkuszu mieszczą się maksymalnie cztery fiszki. Po wycięciu i złożeniu każda ma wymiary 63 × 84 mm.
 
+[Więcej fiszek do wydrukowania: zwierzęta, budynki, ryby i przedmioty](./pdfs/README.md)
+
 | Pora roku | Fiszki | Strony A4 | PDF |
 | --- | ---: | ---: | --- |
 | Wiosna | 27 | 7 | [Pobierz PDF z wiosną](./spring-crop-flashcards-print-a4.pdf?raw=true) |

@@ -4,6 +4,8 @@
 
 Baixe grátis 95 cartões de vocabulário em inglês inspirados nas plantações de Stardew Valley, com ilustrações e frases de exemplo. Há um PDF A4 para cada estação. Cada folha comporta até quatro cartões de 63 × 84 mm depois de recortados e dobrados.
 
+[Mais cartões para imprimir: animais, construções, peixes e itens](./pdfs/README.md)
+
 | Estação | Cartões | Páginas A4 | PDF |
 | --- | ---: | ---: | --- |
 | Primavera | 27 | 7 | [Baixar PDF da primavera](./spring-crop-flashcards-print-a4.pdf?raw=true) |

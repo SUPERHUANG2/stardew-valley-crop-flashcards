@@ -4,6 +4,8 @@
 
 Descarga gratis 95 tarjetas de vocabulario en inglés sobre los cultivos de Stardew Valley, con ilustraciones y frases de ejemplo. Hay un PDF A4 para cada estación. Cada hoja contiene hasta cuatro tarjetas de 63 × 84 mm una vez recortadas y dobladas.
 
+[Más tarjetas imprimibles: animales, edificios, peces y objetos](./pdfs/README.md)
+
 | Estación | Tarjetas | Páginas A4 | PDF |
 | --- | ---: | ---: | --- |
 | Primavera | 27 | 7 | [Descargar PDF de primavera](./spring-crop-flashcards-print-a4.pdf?raw=true) |

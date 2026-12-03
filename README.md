@@ -4,6 +4,8 @@
 
 Download free A4 PDFs with 95 English vocabulary flashcards inspired by Stardew Valley. The four seasonal decks pair illustrated cards with English example phrases. Each A4 sheet fits up to four cards, measuring 63 × 84 mm after cutting and folding.
 
+[More printable flashcards: animals, buildings, fish, and items](./pdfs/README.md)
+
 | Season | Cards | A4 pages | PDF |
 | --- | ---: | ---: | --- |
 | Spring | 27 | 7 | [Download Spring PDF](./spring-crop-flashcards-print-a4.pdf?raw=true) |

@@ -4,6 +4,8 @@
 
 Scarica gratis 95 flashcard di vocabolario inglese sulle colture di Stardew Valley, con illustrazioni e frasi di esempio. C’è un PDF A4 per ogni stagione. Su un foglio entrano fino a quattro carte da 63 × 84 mm dopo il ritaglio e la piegatura.
 
+[Altre flashcard da stampare: animali, edifici, pesci e oggetti](./pdfs/README.md)
+
 | Stagione | Carte | Pagine A4 | PDF |
 | --- | ---: | ---: | --- |
 | Primavera | 27 | 7 | [Scarica il PDF della primavera](./spring-crop-flashcards-print-a4.pdf?raw=true) |

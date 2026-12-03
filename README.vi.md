@@ -4,6 +4,8 @@
 
 Tải miễn phí 95 thẻ từ vựng tiếng Anh về cây trồng trong Stardew Valley, có hình minh họa và câu ví dụ. Mỗi mùa có một tệp PDF khổ A4. Mỗi tờ in được tối đa bốn thẻ, mỗi thẻ có kích thước 63 × 84 mm sau khi cắt và gấp.
 
+[Thêm thẻ học có thể in: động vật, công trình, cá và vật phẩm](./pdfs/README.md)
+
 | Mùa | Số thẻ | Số trang A4 | PDF |
 | --- | ---: | ---: | --- |
 | Mùa xuân | 27 | 7 | [Tải PDF mùa xuân](./spring-crop-flashcards-print-a4.pdf?raw=true) |

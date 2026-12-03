@@ -4,6 +4,8 @@
 
 Stardew Valley ürünlerinden esinlenen 95 İngilizce kelime kartını ücretsiz indir. Görseller ve örnek cümleler içeren kartlar, her mevsim için ayrı bir A4 PDF olarak sunulur. Bir yaprağa en fazla dört kart sığar. Kesilip katlandığında her kart 63 × 84 mm boyutundadır.
 
+[Diğer yazdırılabilir kartlar: hayvanlar, binalar, balıklar ve eşyalar](./pdfs/README.md)
+
 | Mevsim | Kart sayısı | A4 sayfa sayısı | PDF |
 | --- | ---: | ---: | --- |
 | İlkbahar | 27 | 7 | [İlkbahar PDF’sini indir](./spring-crop-flashcards-print-a4.pdf?raw=true) |

@@ -4,6 +4,8 @@
 
 Unduh gratis 95 kartu kosakata bahasa Inggris tentang tanaman di Stardew Valley, lengkap dengan ilustrasi dan contoh kalimat. Tersedia satu PDF A4 untuk setiap musim. Satu lembar memuat hingga empat kartu yang masing-masing berukuran 63 × 84 mm setelah dipotong dan dilipat.
 
+[Kartu belajar cetak lain: hewan, bangunan, ikan, dan barang](./pdfs/README.md)
+
 | Musim | Kartu | Halaman A4 | PDF |
 | --- | ---: | ---: | --- |
 | Musim semi | 27 | 7 | [Unduh PDF musim semi](./spring-crop-flashcards-print-a4.pdf?raw=true) |
